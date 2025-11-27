@@ -13,6 +13,7 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Audio,
 		C3.Plugins.Text,
 		C3.Plugins.Button,
+		C3.Plugins.Touch,
 		C3.Plugins.System.Cnds.OnLayoutStart,
 		C3.Plugins.Audio.Acts.Play,
 		C3.Plugins.System.Cnds.EveryTick,
@@ -27,12 +28,11 @@ self.C3_GetObjectRefTable = function () {
 		C3.Plugins.Keyboard.Cnds.OnKey,
 		C3.Behaviors.Platform.Cnds.IsMoving,
 		C3.Behaviors.Platform.Cnds.OnStop,
-		C3.Behaviors.Platform.Cnds.IsJumping,
-		C3.Behaviors.Platform.Cnds.OnLand,
-		C3.Plugins.System.Cnds.Else,
 		C3.Behaviors.Platform.Cnds.IsOnFloor,
 		C3.Plugins.Sprite.Cnds.OnAnimFinished,
 		C3.Behaviors.Platform.Acts.SetMaxSpeed,
+		C3.Plugins.Touch.Cnds.IsTouchingObject,
+		C3.Plugins.Touch.Cnds.OnTouchObject,
 		C3.Plugins.Sprite.Cnds.CompareInstanceVar,
 		C3.Plugins.Sprite.Cnds.OnCollision,
 		C3.Plugins.Sprite.Acts.SetInstanceVar,
@@ -90,6 +90,11 @@ self.C3_JsPropNameTable = [
 	{TXTTitulo: 0},
 	{btn: 0},
 	{Linh_final: 0},
+	{BTN_esquerdo: 0},
+	{BTN_direita: 0},
+	{BTN_pulo: 0},
+	{BTN_ATACK: 0},
+	{Toque: 0},
 	{Vidas: 0}
 ];
 
@@ -120,5 +125,10 @@ self.InstanceType = {
 	png_menu: class extends self.ISpriteInstance {},
 	TXTTitulo: class extends self.ITextInstance {},
 	btn: class extends self.IButtonInstance {},
-	Linh_final: class extends self.ISpriteInstance {}
+	Linh_final: class extends self.ISpriteInstance {},
+	BTN_esquerdo: class extends self.ISpriteInstance {},
+	BTN_direita: class extends self.ISpriteInstance {},
+	BTN_pulo: class extends self.ISpriteInstance {},
+	BTN_ATACK: class extends self.ISpriteInstance {},
+	Toque: class extends self.IInstance {}
 }
